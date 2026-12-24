@@ -12,7 +12,25 @@
   "input": {
     "creative_package": null,
     "locked_decisions": [],
-    "references": [],
+    "references": [
+      {
+        "name": null,
+        "file": null,
+        "shows": null,
+        "at_s": null,
+        "test_frame": null,
+        "camera": null,
+        "light_direction": null,
+        "subject_share_of_frame": null,
+        "must_match": [
+          "material",
+          "color",
+          "light",
+          "composition"
+        ],
+        "departures": []
+      }
+    ],
     "assets": []
   },
   "direction": {
@@ -23,6 +41,8 @@
     "diagnostic_moment": null
   },
   "delivery": {
+    "shown_on": null,
+    "aspect": null,
     "fps": null,
     "duration_s": null,
     "resolution_px": null,
@@ -83,6 +103,14 @@
     "perspective": null,
     "stems": []
   },
+  "looks": [
+    {
+      "name": null,
+      "values": {},
+      "chosen_because": null,
+      "locked_at": null
+    }
+  ],
   "review": {
     "proof_frames": [],
     "motion_windows": [],
@@ -90,6 +118,9 @@
   },
   "build": {
     "device": "auto",
+    "spend_limit": null,
+    "ready_by": null,
+    "reviewed_draft_by": null,
     "preview": {},
     "final": {},
     "output": null

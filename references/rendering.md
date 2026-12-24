@@ -41,7 +41,7 @@ For a custom evaluator, changing topology or moving lights, compare against expl
 
 ## Spend rays where they change the image
 
-Compare the same crop against a higher-quality reference under the same display transform. Inspect full delivery pixel density for hair, caustics and highlights. Change one variable at a time.
+Compare the same crop against a higher-quality reference under the same display transform. Inspect full delivery pixel density for hair, caustics and highlights. Change one variable at a time. [Faults](faults.md) lists more symptoms with their causes, from highlights like torn paper to light that blinks between frames.
 
 | Symptom | Isolation and correction |
 |---|---|

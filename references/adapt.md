@@ -2,7 +2,7 @@
 
 ## Resolve the source before coding
 
-The baseline is [Zambrini/squirrel-view-opus-5-6 at fa49103](https://github.com/Zambrini/squirrel-view-opus-5-6/tree/fa49103ac98f76af4641946278794ffd9e3a49cf). Read README.md and make.sh first. The published tree has one film, no general prompt parser, no platform-independent launcher and no checked-in frames. Inspect the actual Python before calling helpers. For read-only inspection use a local checkout, GitHub file tools available in Claude or public source links pinned to the full revision. For production use a project-local source checkout at that revision when available. Preserve folder names. Keep provenance. The reviewed tree has no license file. Do not bundle the upstream source into a public template by default.
+The baseline is [Zambrini/squirrel-view-opus-5-6 at fa49103](https://github.com/Zambrini/squirrel-view-opus-5-6/tree/fa49103ac98f76af4641946278794ffd9e3a49cf). Read README.md and make.sh first. The published tree has one film, no general prompt parser, no platform-independent launcher and no checked-in frames. Inspect the actual Python before calling helpers. For read-only inspection use a local checkout, GitHub file tools available in Claude or public source links pinned to the full revision. For production use a project-local source checkout at that revision when available. Preserve folder names. Keep provenance. The reviewed tree predates its license file. The author published the project under the MIT License on 23 December 2026, in commit 58a137cf. Do not bundle the upstream source into a public template by default.
 
 ## Choose how much of the original to retain
 

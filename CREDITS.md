@@ -2,6 +2,8 @@
 
 Hummingbird builds on two projects. It contains no shader code from them, only descriptions, values, commands and an index that points to their sources at a fixed revision.
 
+The chapters on building, comparing, farm, repair and faults were added after making a 20-second film of a hummingbird. They are not the work of the two original authors. In the pictures in `assets/comparisons`, the storyboard panels are the reference pictures that came with the brief for that film. Everything else in them was rendered with Blender Cycles.
+
 ## Squirrel View by Zambrini
 
 [Zambrini/squirrel-view-opus-5-6](https://github.com/Zambrini/squirrel-view-opus-5-6), read at revision `fa49103ac98f76af4641946278794ffd9e3a49cf`. The way of working in this skill comes from it: one shared performance from which picture, camera and sound are computed, written in Python and rendered with Blender Cycles.
