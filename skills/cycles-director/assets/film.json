@@ -1,0 +1,97 @@
+{
+  "schema": "squirrel-genius/1",
+  "project_id": null,
+  "revision": 1,
+  "source": {
+    "repository": "Zambrini/squirrel-view-opus-5-6",
+    "revision": "fa49103ac98f76af4641946278794ffd9e3a49cf",
+    "reuse": [],
+    "adapt": [],
+    "replace": []
+  },
+  "input": {
+    "creative_package": null,
+    "locked_decisions": [],
+    "references": [],
+    "assets": []
+  },
+  "direction": {
+    "initial_state": null,
+    "change": null,
+    "final_state": null,
+    "visual_language": null,
+    "diagnostic_moment": null
+  },
+  "delivery": {
+    "fps": null,
+    "duration_s": null,
+    "resolution_px": null,
+    "audio_rate_hz": 48000,
+    "seed": 1
+  },
+  "subject": {
+    "id": null,
+    "scale_reference": null,
+    "representation": null,
+    "authored_controls": [],
+    "derived_channels": [],
+    "constraints": [],
+    "simulation_caches": []
+  },
+  "camera": {
+    "observer": null,
+    "projection": null,
+    "sensor_width_mm": null,
+    "lens_mm": null,
+    "shutter_frames": null,
+    "shutter_sample_offsets": null,
+    "motivation": null
+  },
+  "set": {
+    "units": "m",
+    "up": "Z",
+    "anchor_frames": [],
+    "key_light": null,
+    "sightlines": [],
+    "high_detail_regions": [],
+    "far_field": null
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "start_s": 0,
+      "end_s": null,
+      "cut_in": false,
+      "audience_notices": null,
+      "camera": null,
+      "focus_target": null,
+      "action": null,
+      "consequence": null,
+      "sound": null,
+      "hold_s": null,
+      "world_rate_keys": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "events": [],
+  "sound": {
+    "mode": null,
+    "perspective": null,
+    "stems": []
+  },
+  "review": {
+    "proof_frames": [],
+    "motion_windows": [],
+    "failure_conditions": []
+  },
+  "build": {
+    "device": "auto",
+    "preview": {},
+    "final": {},
+    "output": null
+  }
+}
