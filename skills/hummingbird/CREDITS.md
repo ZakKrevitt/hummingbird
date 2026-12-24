@@ -1,6 +1,6 @@
 # Credits
 
-Squirrel Genius builds on two projects. It contains no shader code from them, only descriptions, values, commands and an index that points to their sources at a fixed revision.
+Hummingbird builds on two projects. It contains no shader code from them, only descriptions, values, commands and an index that points to their sources at a fixed revision.
 
 ## Squirrel View by Zambrini
 

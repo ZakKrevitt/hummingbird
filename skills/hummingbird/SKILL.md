@@ -1,9 +1,9 @@
 ---
-name: squirrel-genius
+name: hummingbird
 description: Direct procedural 3D films, look development and animation for any subject or visual style using Python and Blender Cycles. Use for planning, storyboards, materials, lighting, realistic or stylized rendering, shader selection, motion, preview review, production and the Squirrel View method. Search 1,000 GLSL Studies by effect and translate selected techniques into Cycles or a requested WebGL version. Keep planning, code, previews and final rendering separate.
 ---
 
-# Squirrel Genius
+# Hummingbird
 
 ## Match the requested stage
 
