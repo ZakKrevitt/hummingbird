@@ -22,12 +22,7 @@
         "camera": null,
         "light_direction": null,
         "subject_share_of_frame": null,
-        "must_match": [
-          "material",
-          "color",
-          "light",
-          "composition"
-        ],
+        "must_match": [],
         "departures": []
       }
     ],

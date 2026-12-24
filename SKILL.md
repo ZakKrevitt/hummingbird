@@ -55,8 +55,8 @@ For a finished film this order saves the most time and money. Leave out what the
 4. **Parts beside their references.** In each round, name the three most visible differences and fix those.
 5. **Real parts, one at a time.** After each swap check the path of the light, the aperture and the approved view.
 6. **Locked looks.** Approve each look in the full scene, at delivery size and in consecutive frames.
-7. **A small draft of every frame.** Measure all frames, have the draft reviewed, and fix what turns up. Final frames start only after this. Read "Before renting" in [Farm](references/farm.md) now, even if one computer renders everything.
-8. **The final render.** Time every shot, cure the slowest one, work out the cost, prove that separate starts give the same picture, then share the frames.
+7. **A small draft of every frame.** Measure all frames, have the draft reviewed, and fix what turns up. Final frames start only after this. Read "Before the final render" in [Farm](references/farm.md) now, even if one computer renders everything.
+8. **The final render.** Time every shot, cure the slowest one, work out the cost, prove that separate starts give the same picture, then share the frames. Every sixteenth frame comes first, then every eighth, and so on, so that an unfinished render still covers the whole film.
 9. **Eyes on finished frames.** Lay them on one sheet while the rest renders. Finish the sound and rehearse the finishing meanwhile.
 10. **Delivery that can be changed.** Keep the frames from before the grade, a copy without grain and one file with all settings. When a wish comes, look up in the table at the end of [Production](references/production.md) what has to be made again, and change only that. [Repair](references/repair.md)
 

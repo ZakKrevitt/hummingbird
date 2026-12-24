@@ -2,17 +2,17 @@
 
 Final frames are the expensive part of a film. This chapter keeps the bill small and the night calm. The numbers come from the hummingbird film: 480 frames in 4K on up to eight rented cards.
 
-## Before renting
+## Before the final render
 
 1. **Agree on three things with the user:** a spending limit, the hour the film has to be ready, and the hour by which a reviewed draft must have passed.
-2. **Review a cheap draft of the whole film.** Render every frame small (960 pixels wide, 48 samples were enough), run the checks from [comparing](comparing.md) over all frames, and give the draft, the brief and the reference pictures to reviewers who have not seen the work. Fix what they find before a single final frame is rendered. In the hummingbird film the review began half an hour after the final render had started, and most of the 4K frames from almost an hour on several cards had to be set aside.
+2. **Review a cheap draft of the whole film.** Render every frame small, at half the delivery width or less (for this 4K film, 960 pixels wide and 48 samples were enough), run the checks from [comparing](comparing.md) over all frames, and give the draft, the brief and the reference pictures to reviewers who have not seen the work. Fix what they find before a single final frame is rendered. In the hummingbird film the review began half an hour after the final render had started, and most of the 4K frames from almost an hour on several cards had to be set aside.
 3. **Search the frame for cut ends and corners.** By script, for everything that enters the picture: does a stem, branch or tube end inside the frame, and are the straight pieces of an outline longer than a few pixels at its closest distance? This fault came back in almost every review.
-4. **Time about eight frames spread over all shots.** One typical frame misleads. Finished frames took between one and ten minutes each.
+4. **Time about eight frames spread over all shots,** on one card of the kind that will render the film. If it has to be rented, get the user's yes to its price first, and rent only this one until step 7 is done. One typical frame misleads. Finished frames took between one and ten minutes each.
 5. **Find the one thing that makes the slowest frame slow.** At a fixed low sample count, switch off motion blur, light bounces, layers and single objects in turn. Thousands of copies that each move while the shutter is open are a likely cause. Fusing 20,519 separate feathers into one moving surface took a frame from 194 to 26 seconds with the same look.
 6. **Choose samples by looking.** Render finished frames with half and with double the samples and compare them at full size. If they match, take the lower number. Set it per shot.
 7. **Work out the cost.** For every shot: frames × seconds per frame ÷ 3600 × price per hour. Add setup, building the scene on each machine, tests and storage. Plan the final render at no more than half of the limit: in the hummingbird film one clean pass over all frames was less than half of the whole bill, and tests and corrected rounds were the rest. If it does not fit, cure the slowest shot first, then lower the samples, then the resolution. Ask before changing the length or the frame rate. Stop starting frames when the money left only covers copying the files home.
 
-Time a few frames on the user's own computer as well. Render finals there only if the measured total fits the deadline and the user agrees to have the computer busy that long. Otherwise rent. Check free disk space, and do not let packing and rendering compete for the same processors.
+Time a few frames on the user's own computer as well. Render finals there only if the measured total fits the deadline and the user agrees to have the computer busy that long. Otherwise rent. If renting is ruled out, the limit is hours instead of money: the frames have to fit into about half of the hours left, and what does not fit is cut in the order of step 7. Check free disk space, and do not let packing and rendering compete for the same processors.
 
 ## Choose and test the machines
 

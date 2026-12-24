@@ -12,7 +12,7 @@ Three pairs from the hummingbird film: the storyboard panel on the left, the fin
 2. Cut every storyboard into single pictures, one per shot. Give each a short, lasting name and tie it to one second of the film and one test frame. Use the name in files, code and notes.
 3. Write one view per shot, as data: camera position and direction, roll, lens, aperture, focus distance, direction of the light, size of the main subject as a share of the frame, what lies in front and behind, what is sharp, and the material cues. "The drop fills 43 percent of the frame height, 3.6 cm from the eye" can be tested. "A big shiny drop" cannot.
 4. Where the story allows it, keep one object of known size and place in every shot as a ruler.
-5. Say what has to match: material, color, light and composition. Say what need not: exact shapes and pixels.
+5. Say for each picture what has to match. For a shot that is material, color, light and composition, but not exact shapes and pixels. For an object or a style it is only what the user chose the picture for, such as the paper of a lantern.
 6. Decide which source wins when picture and text disagree. In the hummingbird film the panels ruled the look and the text ruled timing and physics.
 7. Keep a short list of every place where the film leaves the reference, and why. Show it with the final comparison.
 
@@ -79,7 +79,7 @@ Lay finished frames on one sheet in order while the rest still renders. Then let
 - Measure small places. In an average over the whole frame, a leaf that switches between light and dark disappears.
 - Try every new measure on a film that is already approved and on a known fault. If it flags the good film or misses the fault, correct the measure.
 - A flagged frame is a question, not a verdict. Look at it with its neighbors. Fast moves and turning points raise the numbers without any fault.
-- Take the limit from the approved film, and do not start the final render until the numbers pass.
+- Take the limit from an approved film, or from a stretch of the draft that you have looked at and found clean. Do not start the final render until the numbers pass.
 - Numbers also clear a suspicion. A clay version looked darker beside its preview, but the brightness was the same to half a step of 255. Only a color tag was missing.
 
 ## Compare a repair
